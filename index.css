@@ -1,0 +1,23 @@
+html, body {
+  height: 100%;
+}
+body {
+  background-image: url("https://wallpaperaccess.com/full/1768321.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+#scroll-box {
+  width: 400px;
+  height: 200px;
+  overflow: auto;
+  border: 1px solid #ccc;
+  padding: 10px;
+  background-color: hsla(0, 0%, 100%, 0.1);
+  text-align: center;
+}
+#searchForm {
+  margin-top: 50px;
+}
