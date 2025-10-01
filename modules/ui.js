@@ -1,6 +1,20 @@
 export async function movieCard(movies) {
   let container = document.getElementById("movieCards");
   container.innerHTML = "<h1>Search Movies Collection</h1>";
+  let favoriteContainer = document.getElementById("favoriteMovie");
+favoriteContainer.innerHTML = localStorage.getItem("favorites") || "<h1>Favorite Movies Collection</h1>";
+
+movies.forEach(movie => {
+  let card = document.createElement("div");
+  card.querySelector(".add-bttn").addEventListener("click", () => {
+    let favCard = card.cloneNode(true);
+    favCard.querySelector(".add-bttn").remove();
+
+    favoriteContainer.append(favCard);
+    console.log("Successfully Added to Favorite");
+    localStorage.setItem("favorites", favoriteContainer.innerHTML);
+  });
+});
 
   movies.forEach(movie => {
     let card = document.createElement("div");
