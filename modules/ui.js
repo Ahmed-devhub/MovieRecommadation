@@ -27,6 +27,15 @@ movies.forEach(movie => {
       <p><strong>Release Date:</strong> ${movie.release_date}</p>
       <button class="add-bttn">Add to Favorite</button>
     `;
+    let removeButton = document.createElement("button");
+removeButton.textContent = "Remove from Favorite";
+removeButton.addEventListener("click", () => {
+  favCard.remove();
+  console.log("Successfully Remove from Favorite");
+  localStorage.setItem("favorites", favoriteContainer.innerHTML);
+});
+favCard.append(removeButton);
+
     container.append(card);
   });
 
