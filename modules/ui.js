@@ -29,4 +29,12 @@ movies.forEach(movie => {
     `;
     container.append(card);
   });
+
+let addNotes = document.createElement("input");
+addNotes.type = "text";
+addNotes.placeholder = "Notes";
+let br1 = document.createElement("br");
+let br2 = document.createElement("br");
+favCard.append(addNotes, br1, br2);
+
 }
